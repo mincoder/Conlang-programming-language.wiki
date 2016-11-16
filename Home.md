@@ -14,5 +14,5 @@ Packages:
 popup - Add popups
 
 Hello world program:
-`imp:popup
-open:popup:Hello world!`
+`imp:popup`
+`open:popup:Hello world!`
