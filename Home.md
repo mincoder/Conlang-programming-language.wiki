@@ -13,6 +13,6 @@ These are the current commands.
 Packages:
 popup - Add popups
 
-Hello world program:
+Hello world example:
 imp:popup
 open:popup:Hello world!
