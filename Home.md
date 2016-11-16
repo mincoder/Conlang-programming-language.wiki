@@ -13,7 +13,7 @@ These are the current commands.
 Packages:
 popup - Add popups
 
-How to write hello world
+How to write hello world:
 
 imp:popup
 
