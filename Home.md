@@ -14,7 +14,10 @@ var:<name>:<new value> - Creates a number
 These are the current commands.
 
 Packages:
-popup - Add popups
+popup - Add popups - popup:<vaule>
+
+Pre-imported packages(Can not be imported):
+writeConsole - Writes to console - writeConsole:<value>
 
 How to write hello world:
 
