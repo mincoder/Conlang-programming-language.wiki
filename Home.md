@@ -5,8 +5,11 @@ This is essentially the documentation.
 Commands:
 
 imp:<package> - Import a package
-name:<name> - Sets a name for the main class(Not important yet)
+name:<name> - Sets a name for the main class will effect the main class name.
 open:<object>:<args> - Opens an object could be whatever. The object could be a class or a package.
+text:<name>:<value> - Creates a text variable with a value.
+numb:<name>:<value> - Creates a number variable with a value.
+var:<name>:<new value> - Creates a number
 
 These are the current commands.
 
@@ -17,4 +20,4 @@ How to write hello world:
 
 imp:popup
 
-open:popup:Hello world!
+open:popup:"Hello world!"
